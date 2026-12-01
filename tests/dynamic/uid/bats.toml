@@ -1,0 +1,9 @@
+[package]
+name = "uid"
+kind = "bin"
+unsafe = true
+
+[dependencies]
+"array" = ""
+"result" = ""
+"env" = ""
